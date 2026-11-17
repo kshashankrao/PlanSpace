@@ -80,3 +80,4 @@ To back up or migrate your workspace:
 1. Click the **Settings (`⚙`)** icon at the bottom of the left navigation sidebar.
 2. Click **`Export to JSON`** to download a complete snapshot (`planspace-backup-YYYY-MM-DD.json`) of your Tasks, Sprints, Mind Maps, Flowcharts, Docs, Comments, and Daily Notes.
 3. Click **`Import from JSON`** to restore a backup file into PlanSpace.
+

@@ -71,3 +71,4 @@ Clicking any task card or row opens the **Task Modal**.
   - Click the **Eye (`👁`)** icon on a linked Mind Map or Flowchart badge to open an interactive pan/zoom preview right inside the Task Modal.
   - Click the **External Link (`↗`)** icon to jump straight to that Mind Map, Flowchart, or Document in the full editor.
 - **Activity & Image Comments**: Post updates, attach images, or paste screenshots (`Ctrl+V`) directly into the comment thread. Double-click any attached image to inspect it full-screen.
+

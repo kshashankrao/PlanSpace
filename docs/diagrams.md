@@ -62,3 +62,4 @@ Both **Mind Map** and **Flowchart** feature an **`Add to Doc / Task`** button in
   - Click **`Create New Task Linked to this Mind Map / Flowchart`** to create a new issue in your active sprint with the diagram attached.
   - Or select any existing task to link the diagram to it.
 - **Export as PNG**: Click the **Download (`⬇`)** button in the header to export a high-resolution PNG image of your canvas.
+

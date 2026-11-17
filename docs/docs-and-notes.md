@@ -67,3 +67,4 @@ The **Daily Notes** module provides a date-based scratchpad and engineering log.
 - **Single Day vs. Rolling Mode**:
   - **Single Day**: Focuses on the selected date with a dedicated formatting toolbar.
   - **Rolling Mode**: Displays today's note followed by your most recent daily notes in a continuous scrollable feed with a sticky top toolbar.
+
