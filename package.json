@@ -1,7 +1,9 @@
 {
   "name": "planspace",
   "private": true,
-  "version": "0.0.12",
+  "version": "0.0.13",
+  "description": "PlanSpace — Local-first Agile Planning, Mind Maps, Flowcharts, Rich Docs & Daily Notes",
+  "author": "Shashank Rao",
   "main": "dist-electron/main.js",
   "type": "module",
   "scripts": {
@@ -81,6 +83,10 @@
     "directories": {
       "output": "release"
     },
+    "files": [
+      "dist/**/*",
+      "dist-electron/**/*"
+    ],
     "win": {
       "target": [
         "nsis"

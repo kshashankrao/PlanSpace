@@ -5,11 +5,9 @@ import App from './App.tsx'
 import { ErrorBoundary } from './ErrorBoundary.tsx'
 import { seedSampleData } from './utils/seedData.ts'
 
-// Auto-seed if requested or on initial load
+// Only seed sample data when explicitly requested via ?seed=true
 if (window.location.search.includes('seed=true')) {
   seedSampleData(true);
-} else {
-  seedSampleData(false);
 }
 (window as any).seedSampleData = seedSampleData;
 
